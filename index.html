@@ -163,6 +163,7 @@ h2 em { color: var(--accent); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .phone { border-color: #2a2e37; } }
 .feature h3 em { color: var(--accent); }
 .feature .links { display: flex; gap: 22px; flex-wrap: wrap; }
+.feature + .feature { margin-top: 28px; }
 @media (max-width: 860px) { .apps-head { margin-top: 60px; } .phone { border-width: 4px; border-radius: 20px; } .phones { gap: 10px; } .phone:nth-child(2) { transform: translateY(-14px); } }
 
 /* Upcoming projects */
@@ -407,6 +408,22 @@ footer { border-top: 1px solid var(--line); padding-block: 28px 40px; display: f
         <div class="phone"><img class="lt" src="img/reps-inicio-light.webp" alt="Pantalla de inicio de Reps con el resumen de la semana" width="520" height="1040" loading="lazy"><img class="dk" src="img/reps-inicio-dark.webp" alt="" width="520" height="1040" loading="lazy"></div>
         <div class="phone"><img class="lt" src="img/reps-entreno-light.webp" alt="Entreno en curso en Reps con series y temporizador de descanso" width="520" height="1040" loading="lazy"><img class="dk" src="img/reps-entreno-dark.webp" alt="" width="520" height="1040" loading="lazy"></div>
         <div class="phone"><img class="lt" src="img/reps-progreso-light.webp" alt="Gráfica de progreso del press de banca en Reps" width="520" height="1040" loading="lazy"><img class="dk" src="img/reps-progreso-dark.webp" alt="" width="520" height="1040" loading="lazy"></div>
+      </div>
+    </article>
+    <article class="feature app" aria-labelledby="artabra-title">
+      <div>
+        <span class="label">Demo para un cliente · React y TypeScript</span>
+        <h3 id="artabra-title">Artabra Garage, gestión de <em>taller</em></h3>
+        <p>Una app para Taller Artabra, un taller mecánico de Bergondo (A Coruña). Recoge la entrada de los coches, las órdenes de trabajo, los presupuestos que el cliente acepta desde el móvil, el seguimiento de la reparación, los recambios, los pedidos a proveedores y el inventario. Es una demo: los clientes, coches y precios son inventados.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">Zustand</span><span class="tag">Zod</span><span class="tag">Tests</span></div>
+        <div class="links">
+          <a class="link-arrow" href="artabra/" target="_blank" rel="noopener">Probar la demo →</a>
+        </div>
+      </div>
+      <div class="phones">
+        <div class="phone"><img src="img/artabra-panel.webp" alt="Panel de Artabra Garage con los coches en el taller y las próximas entregas" width="520" height="1040" loading="lazy"></div>
+        <div class="phone"><img src="img/artabra-ordenes.webp" alt="Lista de órdenes de trabajo en Artabra Garage" width="520" height="1040" loading="lazy"></div>
+        <div class="phone"><img src="img/artabra-solicitud.webp" alt="Formulario para que el cliente pida cita en Taller Artabra" width="520" height="1040" loading="lazy"></div>
       </div>
     </article>
   </section>
